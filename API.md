@@ -43,3 +43,32 @@
 }
 }
 </pre>
+<pre>
+{
+    Method:"dishlist",
+    Token:"28afdb4a2adf47ac98e4fc0b9f0c47ab",
+    Paramethers:{
+        Username:"Akrex"
+    }
+}</pre>
+<pre>
+{
+"Status" : "OK",
+"Result" : [
+{
+"Id" : 16,
+"Name" : "Р›Р°РїС€Р° Р±СЂР°С‚РёС€РєР°",
+"Description" : "РћС‡РµРЅСЊ РІРєСѓСЃРЅР°СЏ Р»Р°РїС€Р°",
+"Ingridients" : "РњРЅРѕРіРѕ Р»Р°РїС€Рё",
+"Type" : "РџРµСЂРІРѕРµ Р±Р»СЋРґРѕ",
+"Image" : "http://localhost:34425/Uploads/dish/3d9893a16e538eba3f52f5e3c791e8e6.jpeg",
+"Price" : 21.00,
+"PriceWithIngridients" : 40.00
+},
+"Type" : "Р—Р°РІС‚СЂР°РєРё",
+"Image" : "http://localhost:34425/Uploads/dish/89684377c1706840355555da2e8d9028.png",
+"Price" : 213.32,
+"PriceWithIngridients" : 3213123.00
+}
+]
+}</pre>
