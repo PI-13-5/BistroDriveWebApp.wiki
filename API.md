@@ -10,6 +10,7 @@
 </pre>
 <pre>
 {
+"Status" : "OK",
 "Result" : {
 "Id" : "772ce1c9-d3cf-4270-8063-6b8a02e99bb8",
 "Username" : "Akrex",
@@ -18,7 +19,6 @@
 "Phone" : "23123213123",
 "AvatarUrl" : "http://localhost:34425/Uploads/avatars/772ce1c9-d3cf-4270-8063-6b8a02e99bb81.gif",
 "Address" : "eqweqweq"
-},
-"Status" : "OK"
+}
 }
 </pre>
