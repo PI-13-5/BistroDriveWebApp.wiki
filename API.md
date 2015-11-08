@@ -65,6 +65,11 @@
 "Price" : 21.00,
 "PriceWithIngridients" : 40.00
 },
+{
+"Id" : 32,
+"Name" : "testtest1",
+"Description" : "testtesttesttest123",
+"Ingridients" : "ewtwetwetwe",
 "Type" : "Р—Р°РІС‚СЂР°РєРё",
 "Image" : "http://localhost:34425/Uploads/dish/89684377c1706840355555da2e8d9028.png",
 "Price" : 213.32,
