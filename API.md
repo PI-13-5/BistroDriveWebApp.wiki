@@ -183,7 +183,10 @@
 <pre>
 {
     Method:"orderlist",
-    Token:"28afdb4a2adf47ac98e4fc0b9f0c47ab"
+    Token:"28afdb4a2adf47ac98e4fc0b9f0c47ab",
+    Parameters:{
+        incomingOrders:"true"
+    }
 }</pre>
 <pre>{
 "Status" : "OK",
