@@ -3,7 +3,7 @@
 ### Формат запроса:
 ```
 {
-    Method:"getcitieslist",
+    Method:"getcitylist",
     Token:Ваш_токен
 }
 ```
@@ -11,7 +11,7 @@
 ### Пример запроса
 ```
 {
-    Method:"getcitieslist",
+    Method:"getcitylist",
     Token:"28afdb4a2adf47ac98e4fc0b9f0c47ab"
 }
 ```
